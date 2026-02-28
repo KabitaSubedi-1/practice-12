@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My GitHub Repo Site</title>
+  <meta name="description" content="A clean, modern starter website using HTML, CSS, and JavaScript." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Home">
+      <span class="brand__mark" aria-hidden="true">◆</span>
+      <span class="brand__text">YourName</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" class="btn btn--ghost" type="button" aria-label="Toggle theme">
+        <span class="icon" aria-hidden="true">🌙</span>
+        <span class="btn__label">Theme</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__content">
+        <p class="pill">Open to work • Java • Web • Backend</p>
+        <h1>Build clean apps that feel simple.</h1>
+        <p class="lead">
+          This is a ready-to-push starter website for your GitHub repository:
+          responsive layout, dark mode, smooth scrolling, and a tiny JS dashboard.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">See projects</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+
+        <div class="stats" role="list" aria-label="Quick stats">
+          <div class="stat" role="listitem">
+            <div class="stat__num" id="statStars">—</div>
+            <div class="stat__label">Stars</div>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat__num" id="statVisits">—</div>
+            <div class="stat__label">Visits</div>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat__num" id="statCoffee">—</div>
+            <div class="stat__label">Coffee</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__card" aria-label="Preview card">
+        <div class="card">
+          <div class="card__top">
+            <div class="dot dot--r"></div>
+            <div class="dot dot--y"></div>
+            <div class="dot dot--g"></div>
+            <span class="card__title">demo.js</span>
+          </div>
+          <pre class="code"><code id="codeBlock">// Loading…</code></pre>
+          <div class="card__bottom">
+            <span class="badge">Vanilla JS</span>
+            <span class="badge">Responsive</span>
+            <span class="badge">Dark mode</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section__head">
+        <h2>Projects</h2>
+        <p class="muted">Add your own projects by editing <span class="mono">script.js</span>.</p>
+      </div>
+
+      <div id="projectGrid" class="grid" aria-live="polite"></div>
+    </section>
+
+    <section id="skills" class="section section--alt">
+      <div class="section__head">
+        <h2>Skills</h2>
+        <p class="muted">A simple list you can customize.</p>
+      </div>
+
+      <div class="chips">
+        <span class="chip">Java</span>
+        <span class="chip">Spring Boot</span>
+        <span class="chip">REST APIs</span>
+        <span class="chip">SQL</span>
+        <span class="chip">Git</span>
+        <span class="chip">HTML/CSS</span>
+        <span class="chip">JavaScript</span>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section__head">
+        <h2>Contact</h2>
+        <p class="muted">This form works locally (it just shows a success toast).</p>
+      </div>
+
+      <form id="contactForm" class="form" novalidate>
+        <div class="form__row">
+          <label>
+            <span>Name</span>
+            <input name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" placeholder="you@email.com" required />
+          </label>
+        </div>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" placeholder="Say hi…" required></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Send</button>
+        <p class="muted small">Tip: If you host on GitHub Pages, replace the placeholder name in the header.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> YourName • Built with HTML/CSS/JS</p>
+    <a class="link" href="#top">Back to top ↑</a>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
